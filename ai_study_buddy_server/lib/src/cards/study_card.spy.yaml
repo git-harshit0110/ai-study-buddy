@@ -1,0 +1,8 @@
+class: StudyCard
+table: study_card
+fields:
+  deckTitle: String
+  question: String
+  answer: String
+  difficulty: String
+  createdAt: DateTime

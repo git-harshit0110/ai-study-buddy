@@ -1,0 +1,9 @@
+class: StudyDeck
+table: study_deck
+fields:
+  title: String
+  topic: String
+  description: String
+  authorName: String
+  likes: int
+  createdAt: DateTime
